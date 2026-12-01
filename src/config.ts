@@ -6,23 +6,23 @@
 
 export const SITE = {
   /** Your name; used as the site title. */
-  title: 'Alex Morgan',
+  title: 'Living Life',
   description:
     'Product engineer in Lisbon. Design systems, web apps, and small tools that ship.',
   /** Default author on posts and in feeds. */
-  author: 'Alex Morgan',
-  jobTitle: 'Product Engineer',
+  author: 'Paul Applegate',
+  jobTitle: 'Husband',
   /** Letter in the header badge. */
-  monogram: 'A',
+  monogram: 'PA',
   /** Letters on generated share images. */
-  ogMonogram: 'AM',
+  ogMonogram: 'PA',
   lang: 'en',
   /** "Source" link in the footer; empty string hides it. */
-  sourceUrl: 'https://github.com/trivedi-vatsal/astro-terrazzo',
+  sourceUrl: 'https://github.com/theapplegates/astro-terrazzo',
 }
 
 export const LINKS = {
-  email: 'mailto:hello@example.com',
+  email: 'mailto:me@paulapplegate.com',
   github: 'https://github.com',
   linkedin: 'https://linkedin.com',
   instagram: 'https://instagram.com',
